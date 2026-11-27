@@ -1,112 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giulia & Marco – 14 giugno 2027</title>
-<style>
-  :root {
-    --bg: #f3efe6; --ink: #2b2a28; --muted: #6b665c;
-    --accent: #3d5a4c; --line: #d8d1c2; --card: #fbf9f4; --err: #a3392b;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #1d201e; --ink: #ece8de; --muted: #a19b8d;
-            --accent: #8fb5a0; --line: #3a3f3b; --card: #252927; --err: #e08a7b; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 17px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width: 560px; margin: 0 auto; padding: 56px 22px 80px; }
-  h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); font-weight: 400; line-height: 1.05; margin: 0 0 .3em; }
-  h2 { font-size: 1.3rem; font-weight: 400; margin: 2.4em 0 .6em; }
-  .when { color: var(--muted); font-style: italic; margin: 0; }
-  dl { margin: 0; border-top: 1px solid var(--line); }
-  dl div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem;
-           padding: .8rem 0; border-bottom: 1px solid var(--line); }
-  dt { color: var(--muted); } dd { margin: 0; }
-  a { color: var(--accent); }
-  form { background: var(--card); border: 1px solid var(--line); padding: 22px; border-radius: 6px; }
-  label { display: block; margin: 0 0 1em; font-size: .95rem; color: var(--muted); }
-  input[type=text], input[type=number], textarea, select {
-    display: block; width: 100%; margin-top: .3em; padding: .6em .7em;
-    font: inherit; color: var(--ink); background: var(--bg);
-    border: 1px solid var(--line); border-radius: 4px; }
-  input:focus-visible, textarea:focus-visible, select:focus-visible, button:focus-visible {
-    outline: 2px solid var(--accent); outline-offset: 2px; }
-  .hp { position: absolute; left: -9999px; }   /* honeypot anti-spam */
-  button { font: inherit; width: 100%; padding: .8em; cursor: pointer;
-           background: var(--accent); color: var(--bg); border: 0; border-radius: 4px; }
-  button:disabled { opacity: .6; cursor: wait; }
-  #msg { margin: 1em 0 0; min-height: 1.5em; }
-  #msg.ok { color: var(--accent); } #msg.err { color: var(--err); }
-</style>
-</head>
-<body>
-<main>
-  <h1>Giulia &amp; Marco</h1>
-  <p class="when">14 giugno 2027</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giulia & Marco – 14 giugno 2027</title>
+    <style>
+      :root {
+        --bg: #f3efe6;
+        --ink: #2b2a28;
+        --muted: #6b665c;
+        --accent: #3d5a4c;
+        --line: #d8d1c2;
+        --card: #fbf9f4;
+        --err: #a3392b;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1d201e;
+          --ink: #ece8de;
+          --muted: #a19b8d;
+          --accent: #8fb5a0;
+          --line: #3a3f3b;
+          --card: #252927;
+          --err: #e08a7b;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          17px/1.6 Georgia,
+          "Times New Roman",
+          serif;
+      }
+      main {
+        max-width: 560px;
+        margin: 0 auto;
+        padding: 56px 22px 80px;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 9vw, 3.6rem);
+        font-weight: 400;
+        line-height: 1.05;
+        margin: 0 0 0.3em;
+      }
+      h2 {
+        font-size: 1.3rem;
+        font-weight: 400;
+        margin: 2.4em 0 0.6em;
+      }
+      .when {
+        color: var(--muted);
+        font-style: italic;
+        margin: 0;
+      }
+      dl {
+        margin: 0;
+        border-top: 1px solid var(--line);
+      }
+      dl div {
+        display: grid;
+        grid-template-columns: 7rem 1fr;
+        gap: 1rem;
+        padding: 0.8rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      dt {
+        color: var(--muted);
+      }
+      dd {
+        margin: 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      form {
+        background: var(--card);
+        border: 1px solid var(--line);
+        padding: 22px;
+        border-radius: 6px;
+      }
+      label {
+        display: block;
+        margin: 0 0 1em;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+      input[type="text"],
+      input[type="number"],
+      textarea,
+      select {
+        display: block;
+        width: 100%;
+        margin-top: 0.3em;
+        padding: 0.6em 0.7em;
+        font: inherit;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+      }
+      input:focus-visible,
+      textarea:focus-visible,
+      select:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .hp {
+        position: absolute;
+        left: -9999px;
+      } /* honeypot anti-spam */
+      button {
+        font: inherit;
+        width: 100%;
+        padding: 0.8em;
+        cursor: pointer;
+        background: var(--accent);
+        color: var(--bg);
+        border: 0;
+        border-radius: 4px;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: wait;
+      }
+      #msg {
+        margin: 1em 0 0;
+        min-height: 1.5em;
+      }
+      #msg.ok {
+        color: var(--accent);
+      }
+      #msg.err {
+        color: var(--err);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Giulia &amp; Marco</h1>
+      <p class="when">14 giugno 2027</p>
 
-  <h2>Dove e quando</h2>
-  <dl>
-    <div><dt>Cerimonia</dt><dd>ore 16:00</dd></div>
-    <div><dt>Luogo</dt><dd>Villa Esempio, Via Roma 1, Forlì</dd></div>
-    <div><dt>Mappa</dt><dd><a href="https://maps.google.com/?q=Forlì" target="_blank" rel="noopener">Apri in Google Maps</a></dd></div>
-  </dl>
+      <h2>Dove e quando</h2>
+      <dl>
+        <div>
+          <dt>Cerimonia</dt>
+          <dd>ore 16:00</dd>
+        </div>
+        <div>
+          <dt>Luogo</dt>
+          <dd>Villa Esempio, Via Roma 1, Forlì</dd>
+        </div>
+        <div>
+          <dt>Mappa</dt>
+          <dd>
+            <a
+              href="https://maps.google.com/?q=Forlì"
+              target="_blank"
+              rel="noopener"
+              >Apri in Google Maps</a
+            >
+          </dd>
+        </div>
+      </dl>
 
-  <h2>Ci sei?</h2>
-  <form id="rsvp" novalidate>
-    <label>Nome e cognome
-      <input type="text" name="nome" autocomplete="name" required>
-    </label>
-    <label>Partecipi?
-      <select name="partecipa">
-        <option value="Sì">Ci sono</option>
-        <option value="No">Non riesco</option>
-      </select>
-    </label>
-    <label>Quante persone (te compreso)
-      <input type="number" name="persone" min="1" max="10" value="1">
-    </label>
-    <label>Intolleranze o note
-      <textarea name="note" rows="2"></textarea>
-    </label>
-    <input class="hp" type="text" name="sito" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit">Conferma</button>
-    <p id="msg" role="status"></p>
-  </form>
-</main>
+      <h2>Ci sei?</h2>
+      <form id="rsvp" novalidate>
+        <label
+          >Nome e cognome
+          <input type="text" name="nome" autocomplete="name" required />
+        </label>
+        <label
+          >Partecipi?
+          <select name="partecipa">
+            <option value="Sì">Ci sono</option>
+            <option value="No">Non riesco</option>
+          </select>
+        </label>
+        <label
+          >Quante persone (te compreso)
+          <input type="number" name="persone" min="1" max="10" value="1" />
+        </label>
+        <label
+          >Intolleranze o note
+          <textarea name="note" rows="2"></textarea>
+        </label>
+        <input
+          class="hp"
+          type="text"
+          name="sito"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        />
+        <button type="submit">Conferma</button>
+        <p id="msg" role="status"></p>
+      </form>
+    </main>
 
-<script>
-  // 1) Dopo aver pubblicato lo script in Apps Script, incolla qui l'URL "/exec"
-  const SCRIPT_URL = "INCOLLA_QUI_L_URL_DELLA_WEB_APP";
+    <script>
+      // 1) Dopo aver pubblicato lo script in Apps Script, incolla qui l'URL "/exec"
+      const SCRIPT_URL =
+        "https://script.google.com/macros/s/AKfycbxGOqQI9W9zS5en0OIjUxwweTbYwpiTGMMFszmNRsXWnooBVc2XZaS0-4hSWWl83DadOA/exec";
 
-  const form = document.getElementById("rsvp");
-  const msg = document.getElementById("msg");
-  const btn = form.querySelector("button");
+      const form = document.getElementById("rsvp");
+      const msg = document.getElementById("msg");
+      const btn = form.querySelector("button");
 
-  function show(text, cls) { msg.textContent = text; msg.className = cls; }
+      function show(text, cls) {
+        msg.textContent = text;
+        msg.className = cls;
+      }
 
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(form));
-    if (!data.nome.trim()) { show("Scrivi il tuo nome.", "err"); return; }
-    if (SCRIPT_URL.startsWith("INCOLLA")) { show("Manca l'URL dello script (vedi SCRIPT_URL).", "err"); return; }
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const data = Object.fromEntries(new FormData(form));
+        if (!data.nome.trim()) {
+          show("Scrivi il tuo nome.", "err");
+          return;
+        }
+        if (SCRIPT_URL.startsWith("INCOLLA")) {
+          show("Manca l'URL dello script (vedi SCRIPT_URL).", "err");
+          return;
+        }
 
-    btn.disabled = true; show("Invio in corso…", "");
-    try {
-      // Content-Type text/plain = "richiesta semplice": evita il preflight CORS che Apps Script non gestisce
-      const res = await fetch(SCRIPT_URL, {
-        method: "POST",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify(data)
+        btn.disabled = true;
+        show("Invio in corso…", "");
+        try {
+          // Content-Type text/plain = "richiesta semplice": evita il preflight CORS che Apps Script non gestisce
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data),
+          });
+          const out = await res.json();
+          if (out.ok) {
+            show("Grazie, risposta registrata!", "ok");
+            form.reset();
+          } else {
+            show("Errore: " + (out.error || "riprova"), "err");
+          }
+        } catch (err) {
+          show("Non sono riuscito a inviare. Riprova tra un attimo.", "err");
+        } finally {
+          btn.disabled = false;
+        }
       });
-      const out = await res.json();
-      if (out.ok) { show("Grazie, risposta registrata!", "ok"); form.reset(); }
-      else { show("Errore: " + (out.error || "riprova"), "err"); }
-    } catch (err) {
-      show("Non sono riuscito a inviare. Riprova tra un attimo.", "err");
-    } finally { btn.disabled = false; }
-  });
-</script>
-</body>
+    </script>
+  </body>
 </html>
